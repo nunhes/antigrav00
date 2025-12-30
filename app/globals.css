@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  /* Base */
+  --background: #FDFBF9; /* Warm off-white */
+  --foreground: #1F2937; /* Gray 800 */
+  
+  /* Brand Colors */
+  --primary: #FF8BA7; /* Soft Pink Accent */
+  --primary-foreground: #FFFFFF;
+  --secondary: #A0C4FF; /* Soft Blue/Periwinkle */
+  --secondary-foreground: #FFFFFF;
+  --accent: #FFC6FF; /* Purple/Pink */
+  --accent-foreground: #1F2937;
+  
+  /* UI Elements */
+  --card: #FFFFFF;
+  --card-foreground: #1F2937;
+  --border: #E5E7EB;
+  --input: #F3F4F6;
+  --ring: #FF8BA7;
+  
+  /* Status */
+  --success: #9BF6FF;
+  --warning: #FDFFB6;
+  --destructive: #FFADAD;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-destructive: var(--destructive);
+
+  --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  
+  /* Radius */
+  --radius-lg: 1.5rem; /* More rounded as per screenshot */
+  --radius-md: 1rem;
+  --radius-sm: 0.5rem;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
